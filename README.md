@@ -10,6 +10,7 @@
 
 | Project | Description | Link | Stack |
 |---|---|---|---|
+| 작업증명 판정기 | 무인 농기계의 경로·종료 상태와 방제로봇의 이동·분무 기록을 살펴 실제 작업 수행을 판단하는 기준을 제안. 지너스 팀 본선 발표. | — | — |
 | [CertPass](https://github.com/Hbin77/certpass) | 포장 사진·전성분표 PDF로 국내외 화장품 인증 56종을 사전 판정 — 직접 학습한 OCR + 규칙 엔진 + RF 위험 경보 + LLM 근거 설명 (2026 전남광주 기업 AX 혁신챌린지 우수상, 중소벤처기업부 주최) | [데모](https://devopen-gpu.jntp-ax.or.kr/i/FBi4CwFvT4Pe38Xd/) | PyTorch, FastAPI, RAG |
 | [SoloSeller Shop](https://shop.soloseller.cloud) | 멀티채널(쿠팡·네이버·11번가·SSG) 셀러 관리 SaaS. 국산 NPU 기반 추론 인프라 실증 (NIPA 2026 선정) | [shop.soloseller.cloud](https://shop.soloseller.cloud) | Next.js, FastAPI, PostgreSQL |
 | [AI 남도여행](https://github.com/Hbin77/AI_jn_tour) | TourAPI + RAG 기반 전남 22개 시군 관광 추천 플랫폼 | [jntour.site](https://jntour.site) | TypeScript, RAG |
@@ -43,6 +44,7 @@
 
 ### Awards
 
+- **2026.12** [호남권 AX랩 지능형농업 데이터 활용 경진대회](https://www.jbtp.or.kr/board/view.jbtp?boardId=BBS_0000006&dataSid=21060&menuCd=DOM_000000102001000000) 지능형농기계 부문 **우수상** — 작업증명 판정기 (지너스 팀, 전북테크노파크)
 - **2026.11** 2026 전남광주 기업 AX 혁신챌린지 우수상 — CertPass, 화장품 수출 인증 사전 판정 서비스 (중소벤처기업부·중소벤처기업진흥공단)
 - **2026** 전국민 AI 경진대회 「지역사회 문제해결」 부문 최우수작 — AI 남도여행 (과학기술정보통신부·한국과학창의재단)
 - **2026** NIPA 고성능컴퓨팅 지원사업 AI반도체 트랙 선정 — SoloSeller Shop, Rebellions ATOM PLUS 기반 추론 인프라 실증, AI 아키텍처 총괄
